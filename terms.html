@@ -4,22 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PixToPDF - Terms of Service</title>
+    <meta name="description" content="Terms of Service for PixToPDF and PixToPDF Pro: subscriptions, free trials, the Lifetime purchase, refunds, your content and your rights.">
     <style>
         :root {
             --purple: #7C3AED;
             --bg: #FAFAFA;
             --card: #FFFFFF;
             --text: #1E1E2E;
-            --text-secondary: #6B7280;
+            --text-secondary: #4B5563;
+            --text-muted: #6B7280;
             --border: #E5E7EB;
+            --tint: #F5F3FF;
         }
         @media (prefers-color-scheme: dark) {
             :root {
                 --bg: #0F0F1A;
                 --card: #1A1A2E;
                 --text: #F1F1F6;
-                --text-secondary: #9CA3AF;
+                --text-secondary: #B4BAC5;
+                --text-muted: #9CA3AF;
                 --border: #2D2D44;
+                --tint: #1E1A33;
             }
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -42,33 +47,54 @@
         }
         .updated {
             font-size: 14px;
-            color: var(--text-secondary);
-            margin-bottom: 40px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
         }
         h2 {
             font-size: 20px;
             font-weight: 600;
-            margin-top: 36px;
+            margin-top: 40px;
             margin-bottom: 12px;
+            scroll-margin-top: 16px;
         }
         p, li {
             font-size: 15px;
             color: var(--text-secondary);
             margin-bottom: 12px;
         }
-        ul {
+        strong { color: var(--text); font-weight: 600; }
+        ul, ol {
             padding-left: 20px;
             margin-bottom: 12px;
         }
         li { margin-bottom: 6px; }
         a { color: var(--purple); text-decoration: none; }
         a:hover { text-decoration: underline; }
+        a:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; border-radius: 3px; }
+        .summary {
+            background: var(--tint);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px 24px 8px;
+            margin-bottom: 28px;
+        }
+        .summary h2 { margin-top: 0; font-size: 17px; }
+        .toc {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0 4px;
+            margin-bottom: 8px;
+        }
+        .toc p { font-weight: 600; color: var(--text); margin-bottom: 8px; }
+        .toc ol { columns: 2; column-gap: 32px; }
+        .toc li { font-size: 14px; margin-bottom: 4px; break-inside: avoid; }
+        @media (max-width: 600px) { .toc ol { columns: 1; } }
         footer {
             text-align: center;
             padding: 32px 24px;
             border-top: 1px solid var(--border);
             font-size: 13px;
-            color: var(--text-secondary);
+            color: var(--text-muted);
         }
     </style>
 </head>
@@ -76,40 +102,167 @@
 
 <div class="container">
     <h1>Terms of Service</h1>
-    <p class="updated">Last updated: March 5, 2026</p>
+    <p class="updated">Last updated: December 19, 2026</p>
 
-    <p>By downloading or using PixToPDF ("the App"), you agree to these terms. If you do not agree, please do not use the App.</p>
+    <p>These Terms of Service (also called terms of use) apply when you download or use PixToPDF. By using the app you agree to them. If you don't agree, please don't use the app. Our <a href="privacy.html">Privacy Policy</a> explains how data is handled.</p>
 
-    <h2>1. Use of the App</h2>
-    <p>PixToPDF is a utility app for converting images to PDF and editing PDF documents. You may use the App for personal and commercial purposes in accordance with these terms. You agree not to misuse the App or use it for any unlawful purpose.</p>
+    <div class="summary">
+        <h2>The short version</h2>
+        <ul>
+            <li>PixToPDF is free to use with limits. <strong>PixToPDF Pro</strong> removes them, as a weekly or yearly subscription or a one-time Lifetime purchase.</li>
+            <li>Apple handles every payment, renewal, cancellation and refund. Subscriptions renew automatically until you cancel them in your Apple Account settings.</li>
+            <li>Your photos, scans and PDFs belong to you. They are kept on your device (and, with iCloud Sync, in your own iCloud) and never sent to us.</li>
+            <li>Nothing here takes away your rights as a consumer.</li>
+        </ul>
+    </div>
 
-    <h2>2. Subscriptions</h2>
-    <p>PixToPDF offers a weekly auto-renewable subscription that unlocks premium features. By subscribing, you agree to the following:</p>
+    <nav class="toc" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+            <li><a href="#about">About these Terms</a></li>
+            <li><a href="#app">What PixToPDF does</a></li>
+            <li><a href="#pro">Free version and PixToPDF Pro</a></li>
+            <li><a href="#subscriptions">Subscriptions</a></li>
+            <li><a href="#trials">Free trials</a></li>
+            <li><a href="#lifetime">Lifetime purchase</a></li>
+            <li><a href="#prices">Price changes</a></li>
+            <li><a href="#restore">Restoring purchases and devices</a></li>
+            <li><a href="#refunds">Refunds</a></li>
+            <li><a href="#content">Your content</a></li>
+            <li><a href="#use">Acceptable use</a></li>
+            <li><a href="#ip">Our app</a></li>
+            <li><a href="#third-party">Apple and other services</a></li>
+            <li><a href="#availability">Changes to the app</a></li>
+            <li><a href="#warranty">Disclaimer</a></li>
+            <li><a href="#liability">Limitation of liability</a></li>
+            <li><a href="#ending">Ending these Terms</a></li>
+            <li><a href="#changes">Changes to these Terms</a></li>
+            <li><a href="#law">Your consumer rights</a></li>
+            <li><a href="#general">General</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ol>
+    </nav>
+
+    <h2 id="about">1. About these Terms</h2>
+    <p>These Terms are an agreement between you and the independent developer of PixToPDF ("we", "us"): the one listed as "Seller" in the Information section of <a href="https://apps.apple.com/app/id6760087397">PixToPDF's App Store page</a>. Apple is not a party to them. If you are under the age of majority where you live, you need a parent's or guardian's permission to use PixToPDF and to buy PixToPDF Pro. Apple's Ask to Buy is one way a parent can approve purchases.</p>
+    <p>Your licence to use PixToPDF is granted under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> (the "Standard EULA"). These Terms add details specific to PixToPDF, including PixToPDF Pro. If anything in these Terms conflicts with the Standard EULA, the Standard EULA applies, except where these Terms give you more rights or protection. In that case these Terms apply.</p>
+
+    <h2 id="app">2. What PixToPDF does</h2>
+    <p>PixToPDF turns photos and scanned paper documents into PDFs. It also has tools for the PDFs you make in the app, such as text recognition, compression, watermarks, password protection, merging and page reordering. You may use it for personal and business purposes.</p>
+    <p>Text recognition and compression work automatically and aren't perfect. Recognised text can contain mistakes. Compression turns every page into an image, which lowers quality and removes any searchable or selectable text, including text added by Make Searchable. Please check important documents before you rely on them or send them.</p>
+
+    <h2 id="pro">3. Free version and PixToPDF Pro</h2>
+    <p>PixToPDF is free to download and use, with limits that the app shows you, for example on how many pages a PDF can have and how many PDFs you can save. PixToPDF Pro removes or raises those limits and unlocks the features listed on the purchase screen. Some limits still apply with PixToPDF Pro, such as how many photos you can add to one PDF, and the app shows them.</p>
+    <p>PixToPDF Pro is available as:</p>
     <ul>
-        <li>Payment is charged to your Apple ID account at confirmation of purchase.</li>
-        <li>The subscription automatically renews unless cancelled at least 24 hours before the end of the current period.</li>
-        <li>Your account will be charged for renewal within 24 hours prior to the end of the current period.</li>
-        <li>You can manage and cancel your subscription in your device's Settings under Subscriptions.</li>
-        <li>Any unused portion of a free trial period is forfeited when you purchase a subscription.</li>
+        <li>a <strong>weekly</strong> subscription that renews automatically every week;</li>
+        <li>a <strong>yearly</strong> subscription that renews automatically every year; or</li>
+        <li>a <strong>Lifetime</strong> purchase: a single payment that never renews.</li>
+    </ul>
+    <p>Prices are shown in your local currency in the app and on the App Store before you buy. They may vary by country. All three options give you the same PixToPDF Pro features.</p>
+
+    <h2 id="subscriptions">4. Subscriptions</h2>
+    <ul>
+        <li>Payment is charged to your Apple Account when you confirm the purchase or, if your plan starts with a free trial, when the trial ends.</li>
+        <li>Your subscription renews automatically for the same length of time at the then-current price, unless you cancel it at least 24 hours before the end of the current period.</li>
+        <li>Your Apple Account is charged for the renewal within the 24 hours before the current period ends.</li>
+        <li>You can manage or cancel your subscription at any time in the Settings app: tap your name, then Subscriptions. You can also go to <a href="https://apps.apple.com/account/subscriptions" rel="noopener">apps.apple.com/account/subscriptions</a>, or, while PixToPDF Pro is active, tap Manage Subscription in PixToPDF's Settings tab.</li>
+        <li>When you cancel, the subscription stops renewing and you keep PixToPDF Pro until the end of the period you have paid for. After that, the PDFs you made stay in your library, but the free limits apply again and iCloud Sync stops. For example, you can't save new PDFs while your library is over the free limit.</li>
+        <li>Deleting the app does not cancel a subscription.</li>
+        <li>You can switch between weekly and yearly in the same Subscriptions screen. Apple decides when the change takes effect.</li>
     </ul>
 
-    <h2>3. Intellectual Property</h2>
-    <p>The App and its content, including design, code, and graphics, are owned by PixToPDF and protected by applicable intellectual property laws. You are granted a limited, non-exclusive, non-transferable license to use the App for its intended purpose.</p>
+    <h2 id="trials">5. Free trials</h2>
+    <ul>
+        <li>Some plans may start with a free trial. If one is available to you, the purchase screen shows how long it lasts and what you will pay when it ends, before you start it.</li>
+        <li>Apple decides who can get a trial. Usually it is one introductory offer per Apple Account for PixToPDF Pro subscriptions.</li>
+        <li>Unless you cancel at least 24 hours before the trial ends, it turns into a paid subscription and your Apple Account is charged.</li>
+        <li>If you cancel during a trial, you won't be charged, and you normally keep PixToPDF Pro until the trial ends.</li>
+    </ul>
 
-    <h2>4. User Content</h2>
-    <p>You retain ownership of all photos, documents, and PDFs you create using the App. PixToPDF does not access, collect, or store your content. All processing occurs locally on your device.</p>
+    <h2 id="lifetime">6. Lifetime purchase</h2>
+    <ul>
+        <li>Lifetime is a one-time payment, not a subscription, so it never renews and is never charged again.</li>
+        <li>It never expires. It gives you the same PixToPDF Pro access as a subscription, on any supported device signed in to the same Apple Account, for as long as PixToPDF runs on that device. If PixToPDF is ever removed from the App Store, copies already installed keep PixToPDF Pro.</li>
+        <li>It belongs to the Apple Account that bought it and can't be transferred.</li>
+        <li><strong>Buying Lifetime does not cancel a subscription or free trial you already have.</strong> To avoid being charged again, cancel the subscription in your Apple Account settings (section 4).</li>
+    </ul>
 
-    <h2>5. Disclaimer of Warranties</h2>
-    <p>The App is provided "as is" without warranties of any kind, express or implied. We do not guarantee that the App will be error-free, uninterrupted, or meet your specific requirements.</p>
+    <h2 id="prices">7. Price changes</h2>
+    <p>We may change our prices. If a subscription price changes, Apple tells you in advance and, where required, asks you to agree. If you don't agree, your subscription ends at the end of the current period. A price change never affects a Lifetime purchase you have already made.</p>
 
-    <h2>6. Limitation of Liability</h2>
-    <p>To the maximum extent permitted by law, PixToPDF shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including but not limited to data loss or corruption of files.</p>
+    <h2 id="restore">8. Restoring purchases and devices</h2>
+    <ul>
+        <li>PixToPDF Pro follows your Apple Account. On a new device, sign in with the same Apple Account and tap Restore Purchases in PixToPDF's Settings tab or on the purchase screen.</li>
+        <li>If a purchase needs approval, for example through Apple's Ask to Buy, PixToPDF Pro unlocks once it is approved.</li>
+        <li>We don't promise that PixToPDF Pro can be shared with your family through Family Sharing.</li>
+    </ul>
 
-    <h2>7. Changes to These Terms</h2>
-    <p>We may update these terms from time to time. Continued use of the App after changes are posted constitutes your acceptance of the revised terms.</p>
+    <h2 id="refunds">9. Refunds</h2>
+    <p>Apple handles all payments, so we can't issue refunds ourselves. You can ask Apple for a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Apple decides refund requests under its own terms, including any right to cancel a purchase that the law where you live gives you. If a purchase is refunded, the PixToPDF Pro access it gave you ends.</p>
 
-    <h2>8. Contact</h2>
-    <p>If you have questions about these terms, contact us at <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a>.</p>
+    <h2 id="content">10. Your content</h2>
+    <ul>
+        <li>You own the photos, scans and PDFs you use or create with PixToPDF. We don't claim any rights to them.</li>
+        <li>PixToPDF keeps them on your device, inside the app, and never sends them to us. If you back up your device to iCloud or a computer, the backup can include them. With PixToPDF Pro, iCloud Sync also keeps your library in your own iCloud, as described in our <a href="privacy.html#sharing">Privacy Policy</a>.</li>
+        <li>When you share a PDF or save it to iCloud Drive or another location, the copy is handled by the app or service you choose, under its own terms.</li>
+        <li>Without iCloud Sync, your library stays on one device. Deleting the app deletes your library from your device. A backup made before you deleted it, or your iCloud if iCloud Sync was on, may still hold a copy. With iCloud Sync, deleting or changing a PDF on one device does the same on your other devices. If a PDF is changed on two devices before they sync, PixToPDF keeps both versions as separate PDFs. If a PDF deleted on one device had been changed on another since it last synced, that device keeps its version as a new PDF named "Conflicted Copy", which then syncs to your other devices. Syncing depends on iCloud, your connection and your iCloud storage, so we can't promise it will always be up to date. Please keep copies of important files.</li>
+        <li>Compress, Watermark, Reorder Pages, Make Searchable and Password Protect change the PDF saved in your library, and these changes can't be undone in the app. Share or export a copy first if you want to keep the original.</li>
+        <li>We can't recover a password you add to a PDF, or remove it.</li>
+    </ul>
+
+    <h2 id="use">11. Acceptable use</h2>
+    <p>You agree to use PixToPDF lawfully. In particular, you agree not to:</p>
+    <ul>
+        <li>scan or convert documents you don't have the right to use;</li>
+        <li>use the app to forge documents, deceive anyone, commit fraud or infringe anyone's rights;</li>
+        <li>copy, modify or reverse-engineer the app, or get around its purchase checks, except where the law allows it.</li>
+    </ul>
+
+    <h2 id="ip">12. Our app</h2>
+    <p>PixToPDF, including its name, design, code and graphics, belongs to us and is protected by intellectual property laws. You may use it as allowed by the Standard EULA, on Apple devices you own or control. These Terms don't give you any other rights in the app.</p>
+
+    <h2 id="third-party">13. Apple and other services</h2>
+    <ul>
+        <li>Apple provides the App Store, payments, iCloud Drive and the share and save screens. Your use of them is covered by Apple's terms.</li>
+        <li>We use RevenueCat for purchase analytics, as explained in our <a href="privacy.html">Privacy Policy</a>.</li>
+        <li>Apps and services you share PDFs to have their own terms. We aren't responsible for them.</li>
+        <li>We, not Apple, are responsible for PixToPDF and its support. Questions or claims about the app should come to us (section 21).</li>
+    </ul>
+
+    <h2 id="availability">14. Changes to the app</h2>
+    <p>We keep improving PixToPDF, so its features, the limits of the free version and the app itself may change over time, and the app may one day be withdrawn. Changes won't take away PixToPDF Pro access you have already paid for, whether that is the subscription period you are in or a Lifetime purchase.</p>
+
+    <h2 id="warranty">15. Disclaimer</h2>
+    <p>If you are a consumer, you may have legal rights that can't be excluded, for example if PixToPDF doesn't match its description or isn't of satisfactory quality, and nothing in this section limits them. Beyond those rights, and to the extent the law allows, PixToPDF is provided "as is" and "as available", and we don't promise that it will be free of errors, work without interruption or suit your particular needs.</p>
+
+    <h2 id="liability">16. Limitation of liability</h2>
+    <p>To the extent the law allows, we are not liable for indirect, incidental, special or consequential losses arising from your use of PixToPDF, including lost or damaged files.</p>
+    <p>Nothing in these Terms limits or excludes liability that can't be limited or excluded by law, such as liability for death or personal injury caused by negligence, or for fraud.</p>
+
+    <h2 id="ending">17. Ending these Terms</h2>
+    <ul>
+        <li>You can stop using PixToPDF at any time by deleting the app. If you have a subscription, cancel it as well (section 4).</li>
+        <li>If you seriously or repeatedly break these Terms or the Standard EULA, your right to use the app may end. Where it's reasonable and we can contact you, we'll tell you first and give you a chance to put things right.</li>
+        <li>If your right to use the app ends, we don't delete the PDFs on your device or in your iCloud. Deleting the app yourself removes them from your device (section 10).</li>
+        <li>Sections 10, 12, 15, 16, 19 and 20 continue to apply after these Terms end.</li>
+    </ul>
+
+    <h2 id="changes">18. Changes to these Terms</h2>
+    <p>We may update these Terms from time to time. When we do, we change the date at the top, and the Terms link in the app always opens the latest version. If a change is significant, we'll also mention it in the app's update notes. Changes don't take away anything you have already paid for, such as a Lifetime purchase or the subscription period you are in. If you don't agree with a change, stop using the app and cancel any subscription before it renews.</p>
+
+    <h2 id="law">19. Your consumer rights</h2>
+    <p>If you are a consumer, nothing in these Terms takes away your rights under the mandatory consumer laws of the country where you live, and you can bring a claim in the courts there. The Standard EULA has its own terms on governing law for the licence it grants.</p>
+
+    <h2 id="general">20. General</h2>
+    <ul>
+        <li>These Terms, our Privacy Policy and the Standard EULA are the whole agreement between you and us about PixToPDF. This doesn't limit any rights you have by law because of what we told you about PixToPDF before you bought it, for example on the purchase screen or the App Store page.</li>
+        <li>If a court finds part of these Terms invalid, the rest still applies.</li>
+        <li>If we don't enforce a part of these Terms straight away, we can still enforce it later.</li>
+    </ul>
+
+    <h2 id="contact">21. Contact</h2>
+    <p>For questions about these Terms or the app, email <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a> or visit the <a href="support.html">support page</a>.</p>
 </div>
 
 <footer>
