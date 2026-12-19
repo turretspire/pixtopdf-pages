@@ -4,22 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PixToPDF - Privacy Policy</title>
+    <meta name="description" content="How PixToPDF handles your data: documents are processed on your device and never sent to us. Purchase analytics through RevenueCat, Apple Search Ads attribution, your choices and rights.">
     <style>
         :root {
             --purple: #7C3AED;
             --bg: #FAFAFA;
             --card: #FFFFFF;
             --text: #1E1E2E;
-            --text-secondary: #6B7280;
+            --text-secondary: #4B5563;
+            --text-muted: #6B7280;
             --border: #E5E7EB;
+            --tint: #F5F3FF;
         }
         @media (prefers-color-scheme: dark) {
             :root {
                 --bg: #0F0F1A;
                 --card: #1A1A2E;
                 --text: #F1F1F6;
-                --text-secondary: #9CA3AF;
+                --text-secondary: #B4BAC5;
+                --text-muted: #9CA3AF;
                 --border: #2D2D44;
+                --tint: #1E1A33;
             }
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -42,33 +47,60 @@
         }
         .updated {
             font-size: 14px;
-            color: var(--text-secondary);
-            margin-bottom: 40px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
         }
         h2 {
             font-size: 20px;
             font-weight: 600;
-            margin-top: 36px;
+            margin-top: 40px;
             margin-bottom: 12px;
+            scroll-margin-top: 16px;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            margin-bottom: 8px;
         }
         p, li {
             font-size: 15px;
             color: var(--text-secondary);
             margin-bottom: 12px;
         }
-        ul {
+        strong { color: var(--text); font-weight: 600; }
+        ul, ol {
             padding-left: 20px;
             margin-bottom: 12px;
         }
         li { margin-bottom: 6px; }
         a { color: var(--purple); text-decoration: none; }
         a:hover { text-decoration: underline; }
+        a:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; border-radius: 3px; }
+        .summary {
+            background: var(--tint);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px 24px 8px;
+            margin-bottom: 28px;
+        }
+        .summary h2 { margin-top: 0; font-size: 17px; }
+        .toc {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0 4px;
+            margin-bottom: 8px;
+        }
+        .toc p { font-weight: 600; color: var(--text); margin-bottom: 8px; }
+        .toc ol { columns: 2; column-gap: 32px; }
+        .toc li { font-size: 14px; margin-bottom: 4px; break-inside: avoid; }
+        @media (max-width: 600px) { .toc ol { columns: 1; } }
         footer {
             text-align: center;
             padding: 32px 24px;
             border-top: 1px solid var(--border);
             font-size: 13px;
-            color: var(--text-secondary);
+            color: var(--text-muted);
         }
     </style>
 </head>
@@ -76,57 +108,234 @@
 
 <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: March 6, 2026</p>
+    <p class="updated">Last updated: December 19, 2026</p>
 
-    <p>PixToPDF ("the App") is committed to protecting your privacy. This policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+    <p>This policy explains what happens to your information when you use PixToPDF on your iPhone or iPad, and when you visit this website.</p>
 
-    <h2>1. Data We Do Not Collect</h2>
-    <p>PixToPDF is designed with a privacy-first approach. We do <strong>not</strong> collect, store, or transmit:</p>
+    <div class="summary">
+        <h2>The short version</h2>
+        <ul>
+            <li><strong>Your documents stay with you.</strong> Your photos, scans, PDFs and the text PixToPDF reads from them are processed on your device. They are never sent to us, and we have no server. With PixToPDF Pro, iCloud Sync can also keep your library in your own iCloud, which we can't access.</li>
+            <li><strong>No account.</strong> You never give us your name or email address to use the app.</li>
+            <li><strong>Purchase analytics.</strong> To understand sales, the app uses a service called RevenueCat. Each time you open the app, RevenueCat receives some technical details about your device, and it receives your App Store purchase records for PixToPDF if you have any. It files them under a random ID rather than your name.</li>
+            <li><strong>No ads and no tracking.</strong> The app shows no ads, doesn't use your advertising identifier and doesn't track you across other companies' apps or websites. We don't sell your data.</li>
+            <li><strong>You're in control.</strong> You can delete your PDFs at any time, and you can ask us to delete the purchase data RevenueCat holds.</li>
+            <li><strong>Your right to object.</strong> You can object to purchase analytics and ad attribution at any time. Section 14 explains how, and what happens when you do.</li>
+        </ul>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+            <li><a href="#who">Who we are</a></li>
+            <li><a href="#documents">Your documents stay on your device</a></li>
+            <li><a href="#permissions">Photos, files and camera</a></li>
+            <li><a href="#purchases">Purchases through Apple</a></li>
+            <li><a href="#revenuecat">Purchase analytics (RevenueCat)</a></li>
+            <li><a href="#ads">Apple Search Ads attribution</a></li>
+            <li><a href="#tracking">No ads, no tracking</a></li>
+            <li><a href="#sharing">Sharing, iCloud and backups</a></li>
+            <li><a href="#contact-us">When you email us</a></li>
+            <li><a href="#website">This website</a></li>
+            <li><a href="#legal-basis">Legal bases (EEA and UK)</a></li>
+            <li><a href="#transfers">Where data is processed</a></li>
+            <li><a href="#retention">How long data is kept</a></li>
+            <li><a href="#rights">Your choices and rights</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#changes">Changes to this policy</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ol>
+    </nav>
+
+    <h2 id="who">1. Who we are</h2>
+    <p>PixToPDF is made by an independent developer ("we", "us"): the one listed as "Seller" in the Information section of <a href="https://apps.apple.com/app/id6760087397">PixToPDF's App Store page</a>. We are responsible for the personal data described in this policy (the "controller" under data protection law). You can reach us at <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a>.</p>
+
+    <h2 id="documents">2. Your documents stay on your device</h2>
+    <p>Everything PixToPDF does with your documents happens on your device, using Apple's built-in technology. This covers turning photos and scans into PDFs, photo filters and adjustments, reading text (OCR), compressing, watermarking, merging, reordering and password protection.</p>
+    <p>The following are <strong>never sent to us</strong> or to any server of ours: the photos you pick, the pages you scan, the PDFs you make, the text the app recognises, the names you give your PDFs, your watermark text and your PDF passwords.</p>
+
+    <h3>What the app keeps on your device</h3>
     <ul>
-        <li>Your photos, images, or documents</li>
-        <li>The PDFs you create, edit, or export</li>
-        <li>Personal information such as your name, email address, or phone number</li>
-        <li>Location data</li>
-        <li>Contacts or calendar information</li>
+        <li>The PDFs you save to your PixToPDF library.</li>
+        <li>Details for each saved PDF: its title, the dates it was created and changed, its page count and file size, a small preview image of the first page, and whether it is searchable or password-protected.</li>
+        <li>A few settings and counters: whether you have finished the welcome screens, how many PDFs you have made and when you were last asked to rate the app (used to space out rating requests), whether you have used the free scan and the free try of a Pro tool, and whether your existing purchases have been sent to RevenueCat (see section 5).</li>
+        <li>Information kept by RevenueCat's software inside the app: its random ID (section 5), a copy of what RevenueCat last told the app about your purchases, and a note of which purchases and which Apple Search Ads token have already been sent.</li>
+        <li>For iCloud Sync: whether you had PixToPDF Pro when the app last checked and, if you are signed in to iCloud, an ID that Apple gives PixToPDF for your iCloud account (used only on this device, to notice when you switch Apple Accounts). If you use iCloud Sync, also whether it is turned on, a record of which version of each PDF this device has, PDFs deleted on another device that are being kept for at least 30 days (section 8), and a second copy of each synced PDF inside the library's database, which is the copy that syncs.</li>
+        <li>Temporary copies. Each time you create a PDF, the app writes a copy to its private temporary folder so you can share or save it from the next screen, even if you don't save the PDF to your library. iOS clears this folder from time to time. Copies made when you share a PDF from your library are removed when you finish sharing, or the next time you open the app.</li>
     </ul>
-    <p>All photo-to-PDF conversion, image editing, OCR text recognition, and PDF processing occurs entirely on your device. Your files never leave your device through our App.</p>
+    <p>Deleting a PDF in the app removes it from your library. If iCloud Sync is on, it is also removed from your iCloud and from your other devices. Deleting the app removes everything it stored on your device, including temporary copies, but not the copy of your library in your iCloud (see section 8).</p>
 
-    <h2>2. Subscription Information</h2>
-    <p>PixToPDF offers a weekly auto-renewable subscription through Apple's App Store. All subscription transactions are handled entirely by Apple. We do not have access to your payment details, credit card number, or Apple ID credentials. We only receive anonymous confirmation of your subscription status to unlock premium features.</p>
-
-    <h2>3. Device Storage</h2>
-    <p>The App stores the following data locally on your device:</p>
+    <h3>Passwords and PDF details</h3>
     <ul>
-        <li>PDF files you create, saved in the App's sandboxed Documents directory</li>
-        <li>PDF metadata (titles, page counts, file sizes, creation dates) for your library</li>
-        <li>App preferences and settings</li>
-        <li>Thumbnail previews of your PDFs</li>
+        <li>When you protect a PDF with a password, the password is used once to lock the file and is never stored or sent anywhere. We can't recover a forgotten password.</li>
+        <li>The password locks the PDF file itself. The small preview of the first page that PixToPDF shows in your library is not locked, so anyone who can open PixToPDF on your device can see it.</li>
+        <li>PDFs you create from photos, scans or image files list "PixToPDF" as the creating app and as the author in the file's properties, and include the date they were made and the iOS version that made them. They don't include your name or your device name, and location or camera details stored in your photos are not copied into the PDF.</li>
     </ul>
-    <p>This data remains on your device and is not transmitted to any external server. You can delete this data at any time by deleting PDFs within the App or by uninstalling the App.</p>
 
-    <h2>4. Photo Library Access</h2>
-    <p>The App requests access to your photo library solely to allow you to select images for PDF creation. Photos are processed locally on your device and are not uploaded, shared, or stored beyond the scope of your current PDF creation session.</p>
+    <h2 id="permissions">3. Photos, files and camera</h2>
+    <ul>
+        <li><strong>Photos.</strong> You choose photos in Apple's photo picker. PixToPDF receives only the photos you select. It doesn't ask for access to your photo library, can't see the rest of it, and never saves anything to it.</li>
+        <li><strong>Files.</strong> If you use From Files, you choose image files in Apple's Files browser. PixToPDF reads only the files you choose, to make your PDF, and doesn't change, move or keep them. It can't see your other files.</li>
+        <li><strong>Camera.</strong> The camera is used only by the document scanner, and only after iOS asks for your permission. Scanned pages are not saved to your photo library. You can turn camera access off at any time in the Settings app under PixToPDF.</li>
+        <li>The app doesn't use your location, contacts, microphone or Face ID, and never asks for permission to track you.</li>
+    </ul>
 
-    <h2>5. Camera Access</h2>
-    <p>The App may request camera access for the document scanning feature. Scanned images are processed locally on your device. No images are transmitted externally.</p>
+    <h2 id="purchases">4. Purchases through Apple</h2>
+    <p>PixToPDF Pro is available as a weekly or yearly subscription, or as a one-time Lifetime purchase, all sold through Apple's App Store. Apple processes every payment, so we never see your card details or your Apple Account details. Apple tells the app on your device which PixToPDF Pro purchases are active, and the app uses that to unlock Pro. Apple's handling of your payment is covered by the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.</p>
+    <p>Apple also gives us statistics about PixToPDF, such as downloads and sales, as totals that don't identify you. If you have chosen to share analytics with app developers on your device, Apple also sends us crash reports and usage statistics for PixToPDF. You can turn this off in the Settings app under Privacy &amp; Security, then Analytics &amp; Improvements.</p>
 
-    <h2>6. Third-Party Services</h2>
-    <p>PixToPDF does not integrate any third-party analytics, advertising, or tracking SDKs. We do not share any data with third parties.</p>
+    <h2 id="revenuecat">5. Purchase analytics (RevenueCat)</h2>
+    <p>We use <strong>RevenueCat, Inc.</strong>, a company based in the United States, to understand how PixToPDF sells: how many people start a trial, buy, renew or cancel, and how much revenue the app makes. RevenueCat also checks that App Store purchases are genuine. RevenueCat works on our behalf as a service provider (a "processor"), under a data processing agreement. It doesn't decide whether you have PixToPDF Pro: Apple does that, on your device.</p>
 
-    <h2>7. Children's Privacy</h2>
-    <p>PixToPDF does not knowingly collect any personal information from children under the age of 13. The App does not require account creation or personal data input.</p>
+    <h3>When the app contacts RevenueCat</h3>
+    <ul>
+        <li>Each time you open PixToPDF, including if you never buy anything.</li>
+        <li>When you buy, renew or restore a purchase.</li>
+        <li>When you open the app and your Apple Account has a PixToPDF purchase that hasn't been sent from this device yet, including a subscription that has since ended. This sends your most recent PixToPDF purchase so it is counted.</li>
+        <li>Once on each installation, if you have PixToPDF Pro at that moment. This sends your existing PixToPDF purchases, for example after you reinstall the app or move to a new device.</li>
+    </ul>
 
-    <h2>8. Data Security</h2>
-    <p>Since all data processing occurs locally on your device and no personal data is transmitted to external servers, your information benefits from the security protections built into iOS, including device encryption and app sandboxing.</p>
+    <h3>What RevenueCat receives</h3>
+    <ul>
+        <li><strong>A random ID</strong> that the app creates the first time it runs. It isn't connected to your name or email. A new one is created if you delete and reinstall the app, but not if you restore your device from a backup.</li>
+        <li><strong>Your App Store purchase records for PixToPDF</strong>, signed by Apple: the plan, transaction numbers, purchase and expiry dates, price and currency, App Store country, and any free trial or offer used. Also Apple's record of when you first downloaded the app and which version it was, which includes a code Apple uses to check that it belongs to your device. Apple keeps its purchase and download ID numbers the same for your Apple Account on every device and after a reinstall, so RevenueCat can connect a new random ID to your earlier purchases.</li>
+        <li><strong>Technical details</strong>, such as device model, iOS version, app version and build, the version of RevenueCat's software, up to three of your preferred languages, App Store country, and whether the app is a test build.</li>
+        <li><strong>Your IP address</strong>, as with any internet connection. RevenueCat says it uses it to estimate your country when your purchase records don't show it, and then drops it rather than keeping it on your record.</li>
+        <li><strong>Your tracking setting:</strong> whether you have allowed apps to ask to track you. The app only reads this setting and never asks you.</li>
+        <li>The Apple Search Ads token described in section 6.</li>
+    </ul>
+    <p>RevenueCat also gets updates about your PixToPDF purchases directly from Apple, such as renewals, cancellations and refunds, with their price, currency and country.</p>
+    <p>RevenueCat never receives your photos, scans, PDFs, document text, file names, name, email address, contacts, precise location or advertising identifier. It only knows your country, from your App Store country or IP address.</p>
+    <p>Earlier versions of PixToPDF also sent your device's "identifier for vendor" with each request to RevenueCat: a code that iOS gives to apps from the same developer on your device. It is not the advertising identifier. If you haven't updated the app, it still does.</p>
+    <p>You can read how RevenueCat handles data in the <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Privacy Policy</a>.</p>
 
-    <h2>9. Your Rights</h2>
-    <p>Since we do not collect or store any personal data on our servers, there is no personal data for us to provide, modify, or delete. All your data is stored locally on your device and is fully under your control. You can delete your data at any time by removing PDFs from the App or uninstalling the App.</p>
+    <h2 id="ads">6. Apple Search Ads attribution</h2>
+    <p>We may advertise PixToPDF with Apple's own App Store ads. To see which ads lead to downloads and purchases, the app asks Apple's AdServices system for a one-time token and sends it to RevenueCat, usually once per install. RevenueCat uses the token to ask Apple whether your download came from an Apple ad. If it did, Apple returns details about the ad, such as the campaign, ad group, keyword and country. Otherwise Apple returns nothing about an ad. RevenueCat keeps these ad details with your random ID and purchase records (section 5).</p>
+    <p>Apple states that the token and these ad details don't identify you or your device and aren't tracking. It doesn't use your advertising identifier, and PixToPDF never asks for permission to track you.</p>
 
-    <h2>10. Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated revision date. Continued use of the App after changes are posted constitutes your acceptance of the revised policy.</p>
+    <h2 id="tracking">7. No ads, no tracking</h2>
+    <ul>
+        <li>PixToPDF shows no ads and contains no advertising software.</li>
+        <li>It doesn't use your advertising identifier (IDFA).</li>
+        <li>It doesn't track you across apps and websites owned by other companies.</li>
+        <li>We don't sell your personal information, and we don't share it for targeted advertising.</li>
+    </ul>
 
-    <h2>11. Contact Us</h2>
-    <p>If you have any questions or concerns about this privacy policy, please contact us at <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a>.</p>
+    <h2 id="sharing">8. Sharing, iCloud and backups</h2>
+    <h3>Sharing is always your choice</h3>
+    <p>A PDF or its text leaves PixToPDF only when you send it somewhere:</p>
+    <ul>
+        <li><strong>Share</strong> opens Apple's share sheet: Mail, Messages, AirDrop, Print, Save to Files or another app. PDFs shared from your library are named after their title. A PDF shared or saved straight after you create it is named PixToPDF followed by the date and time.</li>
+        <li><strong>Save to iCloud</strong> opens Apple's save screen, where you choose iCloud Drive, a folder on your device, or another storage service.</li>
+        <li><strong>Copy</strong> puts recognised text on your device's clipboard.</li>
+    </ul>
+    <p>Once you send a file, the privacy policy of the app or service that receives it applies.</p>
+
+    <h3>iCloud Sync (PixToPDF Pro)</h3>
+    <p>With PixToPDF Pro, iCloud Sync keeps your library the same on every iPhone and iPad signed in to your Apple Account. It is on by default for PixToPDF Pro, and you can turn it off at any time in PixToPDF's Settings tab.</p>
+    <ul>
+        <li>While it is on, PixToPDF stores your saved PDFs and their details (title, dates, page count, file size, preview image, and whether the PDF is searchable or password-protected) in PixToPDF's private space in your iCloud, using Apple's CloudKit.</li>
+        <li>This space belongs to your Apple Account. Apple stores and protects it, and it counts toward your iCloud storage. We can't see it, open it or access it, and nothing in it is sent to us or to RevenueCat.</li>
+        <li>Password-protected PDFs stay locked in iCloud. As on your device, their preview image is not locked.</li>
+        <li>If you turn iCloud Sync off, or PixToPDF Pro ends, PixToPDF stops syncing. Each device keeps the PDFs it already has, and the copy in your iCloud stays there.</li>
+        <li>When a PDF is deleted on another device, PixToPDF moves this device's copy of the file into its private storage, keeps it there for at least 30 days, and removes it the next time PixToPDF starts after that. If you had changed that PDF on this device since it last synced, PixToPDF keeps your version in your library instead, with "(Conflicted Copy)" added to its title.</li>
+        <li>To delete the copy in your iCloud, delete the PDFs in PixToPDF while iCloud Sync is on. You can also delete all of PixToPDF's iCloud data in the Settings app: tap your name, then iCloud, then Manage Storage (or Storage), then PixToPDF.</li>
+    </ul>
+    <h3>Save to iCloud</h3>
+    <p>If you use Save to iCloud and choose iCloud Drive, the file is stored in iCloud Drive by Apple, under your Apple Account. If you choose another storage service, that service's privacy policy applies.</p>
+
+    <h3>Device backups</h3>
+    <p>If you back up your iPhone or iPad with iCloud Backup or to a computer, iOS includes PixToPDF's data in that backup, as it does for most apps. That includes your saved PDFs and their details. Apple and your computer handle these backups, and we can't access them. Restoring a backup brings your library back.</p>
+
+    <h3>Rating the app</h3>
+    <p>Now and then, iOS may show Apple's request to rate PixToPDF, at most three times a year. Any rating or review you give goes to Apple.</p>
+
+    <h2 id="contact-us">9. When you email us</h2>
+    <p>If you write to us using Send Feedback in the app or the email address on this site, we receive your email address and whatever you include in your message. We use them only to reply to you and to fix the problem you report. We use a Gmail account, so your message is also stored by Google under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2 id="website">10. This website</h2>
+    <ul>
+        <li>This website is hosted on GitHub Pages, a service of GitHub, Inc. GitHub logs and stores visitors' IP addresses for security, as described in <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener">GitHub's documentation for GitHub Pages</a>.</li>
+        <li>This page, the Terms of Service and the help page load nothing from other companies.</li>
+        <li>The home page and the guides load fonts from Google Fonts and the App Store badge from Apple. On computers, the home page also loads a QR-code script from cdnjs (Cloudflare). Your browser sends your IP address to these companies when it fetches these files.</li>
+        <li>This website works the same whether or not your browser sends a Do Not Track or Global Privacy Control signal, because neither the website nor the app tracks you across other companies' apps or websites, sells your personal information or shares it for targeted advertising.</li>
+        <li>The website uses no cookies and runs no analytics. Its App Store links carry a label for each link, so Apple's App Store Connect can show us totals of how many App Store visits and downloads came from each one.</li>
+        <li>On the guides, your browser remembers for the current session if you close the "Get the app" bar. That setting stays in your browser and is cleared when you close the tab.</li>
+    </ul>
+
+    <h2 id="legal-basis">11. Legal bases (EEA and UK)</h2>
+    <p>If you are in the European Economic Area or the United Kingdom, we rely on these legal bases:</p>
+    <ul>
+        <li><strong>Providing what you bought:</strong> no personal data comes to us for this. Apple tells the app on your device which PixToPDF Pro purchases are active, the app unlocks Pro, and Apple processes your payment as its own controller. RevenueCat's check that a purchase is genuine, which helps prevent fraud and keeps sales figures accurate, is covered by the purchase analytics below.</li>
+        <li><strong>Purchase analytics and ad attribution (sections 5 and 6):</strong> our legitimate interests in understanding how the app sells and which ads work, so we can keep developing it. We keep this limited: the data isn't linked to your name, is used only for overall sales figures and to see which ads work, isn't used to show you ads, and isn't sold. You have the right to object to this at any time (see "Your right to object" in section 14).</li>
+        <li><strong>Answering your emails:</strong> our legitimate interest in replying to you and fixing the problems you report.</li>
+        <li><strong>Running this website:</strong> our legitimate interest in providing a working, secure website.</li>
+    </ul>
+    <p>Some information comes from Apple, not from you: purchase updates that RevenueCat receives from Apple (section 5) and Apple Search Ads details (section 6).</p>
+    <p>No law or contract requires you to give us personal data. The app sends the data in sections 5 and 6 automatically while you use it. PixToPDF Pro and every feature of the app work independently of RevenueCat. We don't make decisions about you based only on automated processing, including profiling.</p>
+
+    <h2 id="transfers">12. Where data is processed</h2>
+    <p>RevenueCat stores data in the United States, on Amazon Web Services, and uses other service providers listed in its <a href="https://www.revenuecat.com/subprocessors" rel="noopener">subprocessor list</a>. Transfers from the EEA, the UK and Switzerland are protected by the European Commission's Standard Contractual Clauses, with the UK addendum, under RevenueCat's <a href="https://www.revenuecat.com/dpa" rel="noopener">Data Processing Addendum</a>. You can ask us for a copy of these safeguards. Apple, Google, GitHub and Cloudflare handle data under their own policies.</p>
+
+    <h2 id="retention">13. How long data is kept</h2>
+    <ul>
+        <li><strong>On your device:</strong> until you delete the PDF or the app. The small settings and counters stay until you delete the app.</li>
+        <li><strong>PDFs deleted on another device (iCloud Sync):</strong> this device keeps its copy of the file in PixToPDF's private storage for at least 30 days, and removes it the next time PixToPDF starts after that (see section 8 for PDFs you had changed).</li>
+        <li><strong>In your iCloud (iCloud Sync):</strong> until you delete the PDF in PixToPDF while iCloud Sync is on, or delete PixToPDF's data from your iCloud storage (section 8).</li>
+        <li><strong>RevenueCat:</strong> for as long as we use RevenueCat, so that sales figures stay accurate, unless you ask us to delete your record sooner. If we stop using RevenueCat, it deletes the data under its Data Processing Addendum.</li>
+        <li><strong>Emails to us:</strong> only as long as needed to help you and deal with any follow-up. Ask us and we'll delete them sooner.</li>
+    </ul>
+
+    <h2 id="rights">14. Your choices and rights</h2>
+    <h3>Choices you can make yourself</h3>
+    <ul>
+        <li>Delete any PDF in the app, or delete the app to remove everything it stored on your device.</li>
+        <li>Turn iCloud Sync on or off in PixToPDF's Settings tab, and delete PixToPDF's iCloud data in the Settings app (section 8).</li>
+        <li>Turn camera access off in the Settings app.</li>
+        <li>Share and export only what you want to.</li>
+    </ul>
+
+    <h3>Your right to object</h3>
+    <p>You can object at any time to the purchase analytics and ad attribution described in sections 5 and 6. Email <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a> with the order ID of a PixToPDF purchase (see below). We'll delete your RevenueCat record, and we'll delete it again whenever you ask. If you have never bought PixToPDF Pro or started a free trial, we can't find your record (see below), but deleting and reinstalling PixToPDF gives you a new random ID, so the old record is no longer connected to your device.</p>
+    <p>PixToPDF doesn't have a setting to switch these reports off. While the app stays installed, it sends RevenueCat the details in section 5 again the next time you open it, under the same random ID. We only ever use those details for overall sales figures, to see which ads work and to check that purchases are genuine. If you'd rather the app sent nothing at all, deleting it is the only way.</p>
+
+    <h3>Requests to us</h3>
+    <p>Depending on where you live, you can ask us to give you a copy of your personal data, correct it, delete it, limit how we use it, transfer it, or stop using it for purposes based on our legitimate interests. Email <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a> and we'll reply within one month.</p>
+    <p>Because PixToPDF has no accounts, we need a way to find your RevenueCat record. Please include the order ID of a PixToPDF purchase. You can find it in Apple's receipt email or at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. If you have never bought PixToPDF Pro or started a free trial of it, your record holds only technical details and any Apple Search Ads details, under a random ID that the app doesn't show, so we can't find it to act on a request. Deleting and reinstalling PixToPDF gives you a new random ID, and the old record is no longer connected to your device.</p>
+    <p>Deleting your RevenueCat record doesn't cancel an Apple subscription. Cancel that in your Apple Account settings (see our <a href="terms.html">Terms of Service</a>). If you keep using the app, it creates the record again the next time you open it, under the same random ID. A new random ID is made only if you delete and reinstall the app.</p>
+    <p>You can also complain to a data protection authority, such as the one in the EEA country where you live, or the UK regulator (<a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>). We'd appreciate the chance to sort out your concern first.</p>
+
+    <h3>California</h3>
+    <p>California and other US state privacy laws may not apply to us because of our size, but anyone, wherever they live, can make the requests described in this section, and we'll handle them the same way.</p>
+    <p>The app shares these categories of personal information with our service provider RevenueCat, for the purposes in sections 5 and 6:</p>
+    <ul>
+        <li>Identifiers: the random app ID, Apple's purchase and app download ID numbers and IP address (and, in earlier versions of the app, the identifier for vendor).</li>
+        <li>Commercial information: your PixToPDF purchase records.</li>
+        <li>Device information: device model, iOS version and preferred languages.</li>
+        <li>Advertising attribution details from Apple.</li>
+    </ul>
+    <p>We don't sell personal information, don't share it for cross-context behavioral advertising, and don't use sensitive personal information. You have the right to know, delete and correct your personal information, and we won't treat you differently for using these rights. If you email us, we also receive your email address and message (section 9). If we decline a request, you can appeal by replying to our answer with "Appeal" in the subject line, and we'll respond within 45 days.</p>
+
+    <h2 id="children">15. Children</h2>
+    <p>PixToPDF is a general utility and isn't directed at children under 13. We don't knowingly collect personal information from children. If a parent has turned on Apple's Ask to Buy for a child's Apple Account, the parent must approve any purchase. If you believe a child has sent us personal information, contact us and we'll delete it. Teenagers may use the app, so we use the purchase analytics and ad attribution in sections 5 and 6 only for overall sales figures, to see which ads work and to check that purchases are genuine, and never to show anyone ads or to make decisions about them.</p>
+
+    <h2 id="security">16. Security</h2>
+    <ul>
+        <li>Your documents are kept inside PixToPDF's private storage on your device, protected by iOS's app sandbox and, when your device has a passcode, by iOS data protection.</li>
+        <li>The app talks to RevenueCat over encrypted connections.</li>
+        <li>iCloud Sync uses Apple's CloudKit. Apple encrypts this data in transit and when stored, as it does for other iCloud data.</li>
+        <li>RevenueCat's Data Processing Addendum requires it to use the data only on our instructions and to protect it with appropriate technical and organisational security measures. On that basis, we are satisfied that RevenueCat gives your data the same or equal protection as this policy describes.</li>
+    </ul>
+
+    <h2 id="changes">17. Changes to this policy</h2>
+    <p>When this policy changes, we update the date at the top. The Privacy Policy link in the app always opens the latest version. If a change is significant, we'll also mention it in the app's update notes.</p>
+    <p>Changes on December 14, 2026: the app no longer sends your device's identifier for vendor to RevenueCat (section 5). We also added clearer information about your right to object (sections 11 and 14), legal bases (section 11), the iCloud Sync data kept on your device (sections 2, 8 and 13), Do Not Track (section 10) and US state privacy requests (section 14).</p>
+    <p>Changes on December 13, 2026: added iCloud Sync, a PixToPDF Pro feature (section 8).</p>
+    <p>Changes on December 9, 2026: added RevenueCat purchase analytics and Apple Search Ads attribution, the weekly, yearly and Lifetime PixToPDF Pro plans, iCloud and backups, emails to us, this website, and your rights.</p>
+
+    <h2 id="contact">18. Contact</h2>
+    <p>Questions about privacy, or a request about your data: <a href="mailto:turretspire@gmail.com">turretspire@gmail.com</a>.</p>
 </div>
 
 <footer>
